@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Horario de actividades de la feria de discos e inscripción simulada.">
+  <title>Programa e inscripción | DiscyGaming Fest 2027</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cabecera-fila">
+      <a href="index.html" class="logo" title="Ir al inicio">
+        <img src="assets/img/logo.svg" alt="Logo de DiscyGaming Fest">
+        <span>DISCYGAMING FEST</span>
+      </a>
+      <button class="menu-boton" id="menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu" id="menu-principal" aria-label="Menú principal">
+        <a href="index.html">Inicio</a>
+        <a href="programa.html" aria-current="page">Programa e inscripción</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="titulo-pagina">
+      <div class="contenedor">
+        <a href="index.html" class="migas">&larr; Volver al inicio</a>
+        <h1>Programa e inscripción</h1>
+        <p>Todas las actividades del sábado 23 de enero. Elige la tuya en la tabla o directamente en el formulario.</p>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="tabla-caja">
+          <table>
+            <caption>Actividades del día</caption>
+            <thead>
+              <tr>
+                <th scope="col">Actividad</th>
+                <th scope="col">Hora</th>
+                <th scope="col">Tienda responsable</th>
+                <th scope="col">Inscripción</th>
+              </tr>
+            </thead>
+            <tbody>
+          <tr>
+            <td data-etiqueta="Actividad">Prueba de juego en pantalla gigante</td>
+            <td data-etiqueta="Hora" class="hora">10:00 a. m.</td>
+            <td data-etiqueta="Responsable">Wukong Discos</td>
+            <td class="accion"><button type="button" class="boton btn-fila" data-actividad="juego">Elegir</button></td>
+          </tr>
+          <tr>
+            <td data-etiqueta="Actividad">Tasación de colecciones</td>
+            <td data-etiqueta="Hora" class="hora">11:30 a. m.</td>
+            <td data-etiqueta="Responsable">Almas Usadas</td>
+            <td class="accion"><button type="button" class="boton btn-fila" data-actividad="tasacion">Elegir</button></td>
+          </tr>
+          <tr>
+            <td data-etiqueta="Actividad">Torneo relámpago</td>
+            <td data-etiqueta="Hora" class="hora">1:00 p. m.</td>
+            <td data-etiqueta="Responsable">Isla Retro</td>
+            <td class="accion"><button type="button" class="boton btn-fila" data-actividad="torneo">Elegir</button></td>
+          </tr>
+          <tr>
+            <td data-etiqueta="Actividad">Noche de terror en vivo</td>
+            <td data-etiqueta="Hora" class="hora">3:00 p. m.</td>
+            <td data-etiqueta="Responsable">Terror en Disco</td>
+            <td class="accion"><button type="button" class="boton btn-fila" data-actividad="terror">Elegir</button></td>
+          </tr>
+          <tr>
+            <td data-etiqueta="Actividad">Torneo de escuadrones</td>
+            <td data-etiqueta="Hora" class="hora">4:30 p. m.</td>
+            <td data-etiqueta="Responsable">Zona Warzone</td>
+            <td class="accion"><button type="button" class="boton btn-fila" data-actividad="escuadron">Elegir</button></td>
+          </tr>
+          <tr>
+            <td data-etiqueta="Actividad">Trueque de discos</td>
+            <td data-etiqueta="Hora" class="hora">5:30 p. m.</td>
+            <td data-etiqueta="Responsable">Estudio Épico</td>
+            <td class="accion"><button type="button" class="boton btn-fila" data-actividad="trueque">Elegir</button></td>
+          </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion-oscura" id="inscripcion">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <h2>Inscríbete a una actividad</h2>
+          <p>Los campos con <span class="requerido">*</span> son obligatorios. No se guardan datos ni se envían correos.</p>
+        </div>
+        <div class="formulario-caja">
+          <form id="form-inscripcion">
+            <div class="campo">
+              <label for="nombre">Nombre completo <span class="requerido">*</span></label>
+              <input type="text" id="nombre" name="nombre" placeholder="Ej. Lucía Ramos" minlength="3" autocomplete="name" required>
+            </div>
+            <div class="campo">
+              <label for="correo">Correo electrónico <span class="requerido">*</span></label>
+              <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" autocomplete="email" required>
+            </div>
+            <div class="campo">
+              <label for="actividad">Actividad <span class="requerido">*</span></label>
+              <select id="actividad" name="actividad" required>
+                <option value="">Seleccione una actividad</option>
+                <option value="juego">Prueba de juego en pantalla gigante</option>
+                <option value="tasacion">Tasación de colecciones</option>
+                <option value="torneo">Torneo relámpago</option>
+                <option value="terror">Noche de terror en vivo</option>
+                <option value="escuadron">Torneo de escuadrones</option>
+                <option value="trueque">Trueque de discos</option>
+              </select>
+            </div>
+            <button type="submit" class="boton boton-grande">Inscribirme</button>
+            <p class="mensaje" id="mensaje-confirmacion" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie-fila">
+        <div>
+          <h3>DiscyGaming Fest 2027</h3>
+          <p>Feria de venta de discos de videojuegos. Evento ficticio con fines académicos.</p>
+        </div>
+        <div>
+          <h3>Lugar y contacto</h3>
+          <p>Centro de Convenciones Chorrillos, Lima, Perú</p>
+          <p>hola@discygaming.pe</p>
+        </div>
+        <div>
+          <h3>Enlaces</h3>
+          <a href="index.html">Inicio</a>
+          <a href="programa.html">Programa e inscripción</a>
+        </div>
+      </div>
+      <p class="derechos">&copy; 2026 DiscyGaming Fest. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="subir" id="boton-subir" aria-label="Volver arriba">&#8593;</button>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
