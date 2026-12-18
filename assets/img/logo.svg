@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64" role="img" aria-label="Logo DiscyGaming">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2fd0ff"/><stop offset=".6" stop-color="#6c3cf0"/><stop offset="1" stop-color="#ff5b8a"/></linearGradient>
+  </defs>
+  <!-- cuerpo del mando -->
+  <path d="M24 10c-6 0-9 3-11 9L5 48c-2 8 3 12 9 11 5-1 8-5 11-9 2-3 4-4 7-4h32c3 0 5 1 7 4 3 4 6 8 11 9 6 1 11-3 9-11L83 19c-2-6-5-9-11-9-4 0-6 2-9 2H33c-3 0-5-2-9-2z" fill="url(#g)"/>
+  <!-- panel táctil -->
+  <rect x="36" y="14" width="24" height="12" rx="4" fill="#fff" fill-opacity=".85"/>
+  <!-- barras de luz -->
+  <path d="M33 12c-4 0-6 0-9-2M63 12c4 0 6 0 9-2" stroke="#2fd0ff" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <!-- cruceta -->
+  <path d="M22 28h4v-4h4v4h4v4h-4v4h-4v-4h-4z" fill="#0a1128"/>
+  <!-- botones de acción -->
+  <circle cx="74" cy="22" r="3" fill="#0a1128"/><circle cx="74" cy="36" r="3" fill="#0a1128"/>
+  <circle cx="67" cy="29" r="3" fill="#0a1128"/><circle cx="81" cy="29" r="3" fill="#0a1128"/>
+  <!-- palancas -->
+  <circle cx="40" cy="42" r="6" fill="#0a1128"/><circle cx="56" cy="42" r="6" fill="#0a1128"/>
+  <circle cx="40" cy="42" r="3" fill="#2fd0ff" fill-opacity=".6"/><circle cx="56" cy="42" r="3" fill="#2fd0ff" fill-opacity=".6"/>
+</svg>
